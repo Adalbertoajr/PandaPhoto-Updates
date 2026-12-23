@@ -1,17 +1,17 @@
 {
-  "version": "4.45.2",
+  "version": "4.45.5",
   "released_at": "2026-12-23",
-  "notes": "ATUALIZAÇÃO MAIS CUIDADOSA\n\n• Quem deixa o Panda Photo aberto o dia todo também recebe o aviso de\n  versão nova (ele confere de novo a cada 6 horas).\n• No Mac, a atualização mostra uma notificação enquanto instala e avisa\n  se algo der errado.",
+  "notes": "REMODELAR CORPO E PELE\n\n• Novo quadro \"✋ Remodelar corpo e pele\" (em Retrato profissional):\n    - Busto e Bumbum: aumentar ou diminuir, com curva suave.\n    - Cintura: afinar. Quadril: aumentar. Braço: afinar ou engrossar.\n      Escolha a ferramenta e arraste na foto sobre a parte do corpo;\n      depois ajuste a intensidade e, se precisar, gire a área.\n      Dá para arrastar a área para outro lugar e apagar no \"×\".\n    - Dobras: suaviza as dobras e vincos da pele, mantendo a textura.\n    - Estrias: acha as estrias dentro da área e tira, deixando a pele\n      natural (os poros continuam).\n    - 🧽 Borracha: pinte o que quer apagar (mancha, objeto, pessoa no\n      fundo) e o Panda reconstrói o lugar.\n    - ✨ Restaurar IA: pinte a área e a IA do Gemini refaz só aquele\n      pedaço (usa a mesma chave da edição com IA).\n• Busto, quadril e bumbum: só para fotos de pessoas adultas.\n• Cada foto guarda a sua remodelagem: copiar/colar e sincronizar não\n  levam essas áreas para outras fotos.",
   "assets": {
     "windows": {
-      "filename": "PandaPhoto-4.45.2-Windows.bat",
-      "url": "https://github.com/Adalbertoajr/PandaPhoto-Updates/releases/download/v4.45.2/PandaPhoto-4.45.2-Windows.bat",
-      "sha256": "07226e5b633b377c2a4637e529c8ecfcd62f4152e287d8267a48a45d6aeb6aa0"
+      "filename": "PandaPhoto-4.45.5-Windows.bat",
+      "url": "https://github.com/Adalbertoajr/PandaPhoto-Updates/releases/download/v4.45.5/PandaPhoto-4.45.5-Windows.bat",
+      "sha256": "2e58877e0848fd16e8fdd836ccd3d64882b3d60eef82fa9c6b2bf9ac929648e7"
     },
     "mac": {
-      "filename": "PandaPhoto-4.45.2-Mac.command",
-      "url": "https://github.com/Adalbertoajr/PandaPhoto-Updates/releases/download/v4.45.2/PandaPhoto-4.45.2-Mac.command",
-      "sha256": "78801ec74fed6de9812f5be8d409598b48fe8afbc8b450326ecade95eefdd217"
+      "filename": "PandaPhoto-4.45.5-Mac.command",
+      "url": "https://github.com/Adalbertoajr/PandaPhoto-Updates/releases/download/v4.45.5/PandaPhoto-4.45.5-Mac.command",
+      "sha256": "22589d0b6c5b07e5461b0b2720716de86adc07b0e74b629e30efe51bef0d62b0"
     }
   }
 }
