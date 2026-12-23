@@ -1,2 +1,2 @@
-e4779e21bef5c16374dfc1d6f8b8c6403c089de7edf627922c3ab33bf2cb438c  PandaPhoto-4.45.1-Windows.bat
-cbdf6dce12e815b60d06d0af384000f8d79ff99e95f25535d31c7d5b83f36a29  PandaPhoto-4.45.1-Mac.command
+07226e5b633b377c2a4637e529c8ecfcd62f4152e287d8267a48a45d6aeb6aa0  PandaPhoto-4.45.2-Windows.bat
+78801ec74fed6de9812f5be8d409598b48fe8afbc8b450326ecade95eefdd217  PandaPhoto-4.45.2-Mac.command
