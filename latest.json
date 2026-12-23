@@ -1,17 +1,17 @@
 {
-  "version": "4.45.1",
+  "version": "4.45.2",
   "released_at": "2026-12-23",
-  "notes": "Atualizador automático: o Panda Photo verifica novas versões ao abrir, mostra as novidades e pede sua autorização antes de baixar e instalar. Inclui opção “Lembrar depois” e verificação SHA-256 do instalador. Preserva licença, presets e configurações.",
+  "notes": "ATUALIZAÇÃO MAIS CUIDADOSA\n\n• Quem deixa o Panda Photo aberto o dia todo também recebe o aviso de\n  versão nova (ele confere de novo a cada 6 horas).\n• No Mac, a atualização mostra uma notificação enquanto instala e avisa\n  se algo der errado.",
   "assets": {
     "windows": {
-      "filename": "PandaPhoto-4.45.1-Windows.bat",
-      "url": "https://github.com/Adalbertoajr/PandaPhoto-Updates/releases/download/v4.45.1/PandaPhoto-4.45.1-Windows.bat",
-      "sha256": "e4779e21bef5c16374dfc1d6f8b8c6403c089de7edf627922c3ab33bf2cb438c"
+      "filename": "PandaPhoto-4.45.2-Windows.bat",
+      "url": "https://github.com/Adalbertoajr/PandaPhoto-Updates/releases/download/v4.45.2/PandaPhoto-4.45.2-Windows.bat",
+      "sha256": "07226e5b633b377c2a4637e529c8ecfcd62f4152e287d8267a48a45d6aeb6aa0"
     },
     "mac": {
-      "filename": "PandaPhoto-4.45.1-Mac.command",
-      "url": "https://github.com/Adalbertoajr/PandaPhoto-Updates/releases/download/v4.45.1/PandaPhoto-4.45.1-Mac.command",
-      "sha256": "cbdf6dce12e815b60d06d0af384000f8d79ff99e95f25535d31c7d5b83f36a29"
+      "filename": "PandaPhoto-4.45.2-Mac.command",
+      "url": "https://github.com/Adalbertoajr/PandaPhoto-Updates/releases/download/v4.45.2/PandaPhoto-4.45.2-Mac.command",
+      "sha256": "78801ec74fed6de9812f5be8d409598b48fe8afbc8b450326ecade95eefdd217"
     }
   }
 }
