@@ -1,17 +1,17 @@
 {
-  "version": "4.45.6",
+  "version": "4.45.7",
   "released_at": "2026-12-23",
-  "notes": "CORPO DETECTADO AUTOMATICAMENTE\n\n• Cintura, Quadril e Braço agora são achados sozinhos: clique na\n  ferramenta e o Panda coloca a área no lugar certo, no tamanho e no\n  ângulo do corpo. Braço: os dois braços de uma vez.\n• Foto com várias pessoas: aparece o contorno verde de cada uma;\n  clique em quem quer ajustar.\n• Novo controle \"Tamanho\" da área. Continua dando para arrastar a área\n  ou desenhar à mão.\n• O efeito na cintura, quadril e braço agora segue a faixa do corpo\n  (não fica \"redondo\").\n• Na primeira vez, o Panda baixa o detector de corpo (17 MB, do GitHub\n  oficial do OpenCV, conferido por SHA-256). Precisa de internet só\n  nessa vez.\n• Funciona melhor com a pessoa de frente e em pé. De costas, de lado\n  ou em foto pequena, confira a área e arraste se precisar.\n• Créditos: modelos MediaPipe Person Detection e Pose (Google), versão\n  ONNX do OpenCV Zoo, licença Apache 2.0 (revela/pose_mp/LICENSE).",
+  "notes": "EDIÇÃO MAIS NATURAL E EFEITO SHOWS\n\n• 🎤 Shows (em Básico): realça só o FUNDO — mais cor, mais brilho e as\n  luzes do palco \"acendem\". As pessoas ficam como estão.\n• Nitidez nova: só no brilho (sem franja colorida), não realça o ruído e\n  não cria aura clara/escura nas bordas.\n• Redução de ruído nova: tira o ruído mantendo um grão fino natural (a\n  pele não fica de plástico) e limpa as manchas de cor sem vazar a cor.\n• Contraste, Sombras, Realces, Brancos e Pretos mantêm a cor: contraste\n  alto não deixa a pele laranja e sombras não deixam a pele cinza.\n• Claridade sem aura em volta da pessoa contra as luzes.\n• Desembaçar tira de verdade fumaça e névoa de palco.\n• Grão com cara de filme (mais nos meios-tons, sem manchas).\n• Estrias e Dobras agora ficam em \"Pele e rosto\", com intensidade, e\n  funcionam sozinhas em toda a pele do corpo (cabelo fica de fora).\n• Duplo clique zera também as barras do Remodelar corpo.\n• Zoom 100% agora mostra a Borracha e o Restaurar com IA.",
   "assets": {
     "windows": {
-      "filename": "PandaPhoto-4.45.6-Windows.bat",
-      "url": "https://github.com/Adalbertoajr/PandaPhoto-Updates/releases/download/v4.45.6/PandaPhoto-4.45.6-Windows.bat",
-      "sha256": "cbd0af825ac6e0cde1f10c0db7be5198e93684b892779465a0603e580a3017df"
+      "filename": "PandaPhoto-4.45.7-Windows.bat",
+      "url": "https://github.com/Adalbertoajr/PandaPhoto-Updates/releases/download/v4.45.7/PandaPhoto-4.45.7-Windows.bat",
+      "sha256": "ba83f79cbb1212b5a833464cf43de9c8c83b0c0720d83c6a69fe3beeb69c78e6"
     },
     "mac": {
-      "filename": "PandaPhoto-4.45.6-Mac.command",
-      "url": "https://github.com/Adalbertoajr/PandaPhoto-Updates/releases/download/v4.45.6/PandaPhoto-4.45.6-Mac.command",
-      "sha256": "faa906b75e0ff6ab26da12f79788cf3b076e96aec2ecbd0bac833346d083d165"
+      "filename": "PandaPhoto-4.45.7-Mac.command",
+      "url": "https://github.com/Adalbertoajr/PandaPhoto-Updates/releases/download/v4.45.7/PandaPhoto-4.45.7-Mac.command",
+      "sha256": "ac5e8631ddfe238ed844d8f193e71ba545ba5fe1ad30257b8e9fad0ff5d89df7"
     }
   }
 }
