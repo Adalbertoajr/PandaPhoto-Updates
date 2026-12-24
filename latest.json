@@ -1,17 +1,17 @@
 {
-  "version": "4.46.1",
+  "version": "4.47.0",
   "released_at": "2026-12-24",
-  "notes": "CORREÇÃO\n\n• Seleção inteligente: corrigido o erro \"dictionary changed size during\n    iteration\" que aparecia ao analisar pastas grandes (centenas de fotos).\n    O que já foi analisado fica guardado; é só clicar em Selecionar de novo.\n\nVERSÃO 4.46.0 — 🎯 SELEÇÃO INTELIGENTE\n  • Botão \"🎯 Seleção inteligente\" (embaixo, ao lado de Detectar\n    desfocadas). Escolha quantas fotos quer (50, 100, 200, 300, 25%, 50%,\n    um número ou Automático) e o Panda escolhe as melhores.\n  • Para cada foto ele olha: foco no rosto, olhos abertos ou fechados,\n    sorriso e expressão, qualidade do rosto, luz, estouro e ruído.\n  • Repetidas e parecidas (rajada, mesma pose) viram um grupo e fica a\n    melhor de cada grupo; dentro do grupo, a mais tremida ou com a luz\n    pior que as irmãs perde pontos. Sensibilidade ajustável.\n  • Selos nas miniaturas: ✔ escolhida, ★ destaque, ⧉ parecida,\n    😑 olhos fechados, 🌫 desfocada. Filtros em \"Mostrar\".\n  • Revisão: na foto que tem parecidas aparece a barra \"Parecidas\"; clique\n    em outra e \"Escolher esta\" para trocar. Tecla P põe/tira a foto.\n  • Exportar → \"Quais fotos\" → \"🎯 Seleção inteligente\".\n  • A análise fica guardada: mudar a quantidade depois é instantâneo.\n    Velocidade: ~1 a 2 minutos para 1000 fotos.\n  • Óculos escuros/espelhados e rostos muito pequenos não são julgados\n    como \"olhos fechados\".\n  • Créditos: Reconhecimento de expressão facial (OpenCV Zoo, Apache 2.0)\n    e eDifFIQA — qualidade do rosto (Babnik et al., OpenCV Zoo, CC-BY 4.0).\n    Baixados uma vez do GitHub oficial do OpenCV (12 MB), com SHA-256.",
+  "notes": "MAIS RÁPIDO E SEM TRAVAR\n\n• Exportação até 2x mais rápida (Turbo Max e várias versões ao mesmo\n    tempo): redução de ruído e nitidez refeitas, com o mesmo resultado.\n  • Sincronizar edição em 1000+ fotos agora leva menos de 1 segundo, com\n    barra de andamento e sem travar a tela.\n  • Só as miniaturas que estão na tela são atualizadas na hora; as outras\n    atualizam quando você rolar até elas (a tela continua leve).\n  • Auto IA e afinamento em muitas fotos também mostram a barra de andamento.\n\nVERSÃO 4.46.1 — CORREÇÃO\n  • Seleção inteligente: corrigido o erro \"dictionary changed size during\n    iteration\" que aparecia ao analisar pastas grandes (centenas de fotos).\n    O que já foi analisado fica guardado; é só clicar em Selecionar de novo.\n\nVERSÃO 4.46.0 — 🎯 SELEÇÃO INTELIGENTE\n  • Botão \"🎯 Seleção inteligente\" (embaixo, ao lado de Detectar\n    desfocadas). Escolha quantas fotos quer (50, 100, 200, 300, 25%, 50%,\n    um número ou Automático) e o Panda escolhe as melhores.\n  • Para cada foto ele olha: foco no rosto, olhos abertos ou fechados,\n    sorriso e expressão, qualidade do rosto, luz, estouro e ruído.\n  • Repetidas e parecidas (rajada, mesma pose) viram um grupo e fica a\n    melhor de cada grupo; dentro do grupo, a mais tremida ou com a luz\n    pior que as irmãs perde pontos. Sensibilidade ajustável.\n  • Selos nas miniaturas: ✔ escolhida, ★ destaque, ⧉ parecida,\n    😑 olhos fechados, 🌫 desfocada. Filtros em \"Mostrar\".\n  • Revisão: na foto que tem parecidas aparece a barra \"Parecidas\"; clique\n    em outra e \"Escolher esta\" para trocar. Tecla P põe/tira a foto.\n  • Exportar → \"Quais fotos\" → \"🎯 Seleção inteligente\".\n  • A análise fica guardada: mudar a quantidade depois é instantâneo.\n    Velocidade: ~1 a 2 minutos para 1000 fotos.\n  • Óculos escuros/espelhados e rostos muito pequenos não são julgados\n    como \"olhos fechados\".\n  • Créditos: Reconhecimento de expressão facial (OpenCV Zoo, Apache 2.0)\n    e eDifFIQA — qualidade do rosto (Babnik et al., OpenCV Zoo, CC-BY 4.0).\n    Baixados uma vez do GitHub oficial do OpenCV (12 MB), com SHA-256.",
   "assets": {
     "windows": {
-      "filename": "PandaPhoto-4.46.1-Windows.bat",
-      "url": "https://github.com/Adalbertoajr/PandaPhoto-Updates/releases/download/v4.46.1/PandaPhoto-4.46.1-Windows.bat",
-      "sha256": "3a1efd810e217411935deeb951f649cf7f77a0b07cce971d3eeaf3e84d81fce4"
+      "filename": "PandaPhoto-4.47.0-Windows.bat",
+      "url": "https://github.com/Adalbertoajr/PandaPhoto-Updates/releases/download/v4.47.0/PandaPhoto-4.47.0-Windows.bat",
+      "sha256": "732c627132004ac1c5da17b3a6beca30d39e99a36d09a03ac11000224fc1f038"
     },
     "mac": {
-      "filename": "PandaPhoto-4.46.1-Mac.command",
-      "url": "https://github.com/Adalbertoajr/PandaPhoto-Updates/releases/download/v4.46.1/PandaPhoto-4.46.1-Mac.command",
-      "sha256": "a2a23496ba5946c1c15bee3a7aaa5c02d1610d975e881ac2b1458ddd1bc84074"
+      "filename": "PandaPhoto-4.47.0-Mac.command",
+      "url": "https://github.com/Adalbertoajr/PandaPhoto-Updates/releases/download/v4.47.0/PandaPhoto-4.47.0-Mac.command",
+      "sha256": "8a8c54d31991236e0b19c1d895512cc64fee114e5596b2fbdae23048d26a5b9d"
     }
   }
 }
