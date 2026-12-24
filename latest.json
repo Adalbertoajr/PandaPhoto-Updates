@@ -1,17 +1,17 @@
 {
-  "version": "4.45.7",
-  "released_at": "2026-12-23",
-  "notes": "EDIÇÃO MAIS NATURAL E EFEITO SHOWS\n\n• 🎤 Shows (em Básico): realça só o FUNDO — mais cor, mais brilho e as\n  luzes do palco \"acendem\". As pessoas ficam como estão.\n• Nitidez nova: só no brilho (sem franja colorida), não realça o ruído e\n  não cria aura clara/escura nas bordas.\n• Redução de ruído nova: tira o ruído mantendo um grão fino natural (a\n  pele não fica de plástico) e limpa as manchas de cor sem vazar a cor.\n• Contraste, Sombras, Realces, Brancos e Pretos mantêm a cor: contraste\n  alto não deixa a pele laranja e sombras não deixam a pele cinza.\n• Claridade sem aura em volta da pessoa contra as luzes.\n• Desembaçar tira de verdade fumaça e névoa de palco.\n• Grão com cara de filme (mais nos meios-tons, sem manchas).\n• Estrias e Dobras agora ficam em \"Pele e rosto\", com intensidade, e\n  funcionam sozinhas em toda a pele do corpo (cabelo fica de fora).\n• Duplo clique zera também as barras do Remodelar corpo.\n• Zoom 100% agora mostra a Borracha e o Restaurar com IA.",
+  "version": "4.46.0",
+  "released_at": "2026-12-24",
+  "notes": "🎯 SELEÇÃO INTELIGENTE\n\n• Botão \"🎯 Seleção inteligente\" (embaixo, ao lado de Detectar\n  desfocadas). Escolha quantas fotos quer (50, 100, 200, 300, 25%, 50%,\n  um número ou Automático) e o Panda escolhe as melhores.\n• Para cada foto ele olha: foco no rosto, olhos abertos ou fechados,\n  sorriso e expressão, qualidade do rosto, luz, estouro e ruído.\n• Repetidas e parecidas (rajada, mesma pose) viram um grupo e fica a\n  melhor de cada grupo; dentro do grupo, a mais tremida ou com a luz\n  pior que as irmãs perde pontos. Sensibilidade ajustável.\n• Selos nas miniaturas: ✔ escolhida, ★ destaque, ⧉ parecida,\n  😑 olhos fechados, 🌫 desfocada. Filtros em \"Mostrar\".\n• Revisão: na foto que tem parecidas aparece a barra \"Parecidas\"; clique\n  em outra e \"Escolher esta\" para trocar. Tecla P põe/tira a foto.\n• Exportar → \"Quais fotos\" → \"🎯 Seleção inteligente\".\n• A análise fica guardada: mudar a quantidade depois é instantâneo.\n  Velocidade: ~1 a 2 minutos para 1000 fotos.\n• Óculos escuros/espelhados e rostos muito pequenos não são julgados\n  como \"olhos fechados\".\n• Créditos: Reconhecimento de expressão facial (OpenCV Zoo, Apache 2.0)\n  e eDifFIQA — qualidade do rosto (Babnik et al., OpenCV Zoo, CC-BY 4.0).\n  Baixados uma vez do GitHub oficial do OpenCV (12 MB), com SHA-256.",
   "assets": {
     "windows": {
-      "filename": "PandaPhoto-4.45.7-Windows.bat",
-      "url": "https://github.com/Adalbertoajr/PandaPhoto-Updates/releases/download/v4.45.7/PandaPhoto-4.45.7-Windows.bat",
-      "sha256": "ba83f79cbb1212b5a833464cf43de9c8c83b0c0720d83c6a69fe3beeb69c78e6"
+      "filename": "PandaPhoto-4.46.0-Windows.bat",
+      "url": "https://github.com/Adalbertoajr/PandaPhoto-Updates/releases/download/v4.46.0/PandaPhoto-4.46.0-Windows.bat",
+      "sha256": "086cb41b66a17fc76f5607ca8d4bf3e78d2c74283b6dc45621585ed86db58b0c"
     },
     "mac": {
-      "filename": "PandaPhoto-4.45.7-Mac.command",
-      "url": "https://github.com/Adalbertoajr/PandaPhoto-Updates/releases/download/v4.45.7/PandaPhoto-4.45.7-Mac.command",
-      "sha256": "ac5e8631ddfe238ed844d8f193e71ba545ba5fe1ad30257b8e9fad0ff5d89df7"
+      "filename": "PandaPhoto-4.46.0-Mac.command",
+      "url": "https://github.com/Adalbertoajr/PandaPhoto-Updates/releases/download/v4.46.0/PandaPhoto-4.46.0-Mac.command",
+      "sha256": "c87252757a89b2b315cdcca39a3d2132fe8a016ceb0e48d406f9e3b4d49cc990"
     }
   }
 }
