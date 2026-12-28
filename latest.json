@@ -1,17 +1,17 @@
 {
-  "version": "4.59.0",
+  "version": "4.60.0",
   "released_at": "2026-12-28",
-  "notes": "SCOPES PROFISSIONAIS (ESTILO DAVINCI)\n\n• Painel \"Scopes (análise de cor)\" com 4 abas: Histograma, Waveform\n  (luminância), Parade RGB (os 3 canais lado a lado) e Vetorscópio (matiz e\n  saturação, com a linha do tom de pele). Ajuda a conferir exposição e cor\n  como num programa profissional de cinema.\n• Tudo é calculado da prévia, no próprio programa: NÃO deixa a exportação\n  mais lenta.",
+  "notes": "RODAS DE COR (COLOR WHEELS, ESTILO DAVINCI)\n\n• Em \"Color grading\" agora há 3 rodas de cor (Sombras, Médios, Realces):\n  arraste para dar cor a cada faixa de brilho, como num programa de cinema.\n  Duplo clique na roda zera. Os controles de Matiz/Intensidade continuam\n  embaixo, sincronizados com as rodas.\n• Já fazia parte do motor (entra na mesma LUT da exportação): NÃO deixa a\n  exportação mais lenta.",
   "assets": {
     "windows": {
-      "filename": "PandaPhoto-4.59.0-Windows.bat",
-      "url": "https://github.com/Adalbertoajr/PandaPhoto-Updates/releases/download/v4.59.0/PandaPhoto-4.59.0-Windows.bat",
-      "sha256": "f6344588c34d3bdeceab4f7901b94eb69d5f75f3c1ff47b653124893da885601"
+      "filename": "PandaPhoto-4.60.0-Windows.bat",
+      "url": "https://github.com/Adalbertoajr/PandaPhoto-Updates/releases/download/v4.60.0/PandaPhoto-4.60.0-Windows.bat",
+      "sha256": "a38a6c857f24a15278f004b3ac43d042fc4b7ac2625d4bdfc725c1d3ee976555"
     },
     "mac": {
-      "filename": "PandaPhoto-4.59.0-Mac.command",
-      "url": "https://github.com/Adalbertoajr/PandaPhoto-Updates/releases/download/v4.59.0/PandaPhoto-4.59.0-Mac.command",
-      "sha256": "bc0d8e005e1b4fab401aa5a1c5fc44ef9b05c87eb9675cf3a9c0f7b993404df6"
+      "filename": "PandaPhoto-4.60.0-Mac.command",
+      "url": "https://github.com/Adalbertoajr/PandaPhoto-Updates/releases/download/v4.60.0/PandaPhoto-4.60.0-Mac.command",
+      "sha256": "afeaf49f879d15fb690f7273531c9dc5707a683cf5e798cbee236c239cf86208"
     }
   }
 }
