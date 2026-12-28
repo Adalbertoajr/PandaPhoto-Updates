@@ -1,17 +1,17 @@
 {
-  "version": "4.62.0",
+  "version": "4.63.0",
   "released_at": "2026-12-28",
-  "notes": "PRESETS \"LUAN\" (ESTILO SHOW/DVD)\n\n• Novo grupo \"Luan Presets\" com 4 estilos inspirados na coloração de fotos\n  de turnê/DVD (pele quente e natural, fundo azul-petróleo, pretos\n  profundos): Cinematic (Teal & Orange), Palco Quente, Palco Frio e Arena.\n• Observação: são presets que RECRIAM o visual; não são os arquivos\n  originais de ninguém (não dá para extrair presets de fotos publicadas).",
+  "notes": "MOTOR DE EXPORTAÇÃO MAIS ESPERTO\n\n• Concorrência adaptativa: a exportação mede a RAM livre na hora e ajusta\n  quantas fotos processa ao mesmo tempo, evitando travar em lotes grandes\n  (rumo à meta de 5.000 fotos). Divide a capacidade de forma justa quando há\n  várias exportações ao mesmo tempo.\n• Cada processo de trabalho limita as threads internas do OpenCV: acaba a\n  sobrecarga de \"paralelismo dentro de paralelismo\" em computadores com\n  muitos núcleos (exportação mais estável e, em geral, mais rápida).\n• Contagem de núcleos respeita a afinidade/limites do sistema.\n• Não muda resolução, qualidade JPEG nem amostragem de cor.",
   "assets": {
     "windows": {
-      "filename": "PandaPhoto-4.62.0-Windows.bat",
-      "url": "https://github.com/Adalbertoajr/PandaPhoto-Updates/releases/download/v4.62.0/PandaPhoto-4.62.0-Windows.bat",
-      "sha256": "afc2cfbec830f972df0cb6babfcdc125095ada11bc641f13a36044a47760e262"
+      "filename": "PandaPhoto-4.63.0-Windows.bat",
+      "url": "https://github.com/Adalbertoajr/PandaPhoto-Updates/releases/download/v4.63.0/PandaPhoto-4.63.0-Windows.bat",
+      "sha256": "e43822648bee4d00546bfaec1aca3e44421d4dfa061396d5e018ffa61e9ce1f9"
     },
     "mac": {
-      "filename": "PandaPhoto-4.62.0-Mac.command",
-      "url": "https://github.com/Adalbertoajr/PandaPhoto-Updates/releases/download/v4.62.0/PandaPhoto-4.62.0-Mac.command",
-      "sha256": "b29da848f9543313b6c5d8a87ab56daaddd32fe1becd23ce760fd218bc5520a5"
+      "filename": "PandaPhoto-4.63.0-Mac.command",
+      "url": "https://github.com/Adalbertoajr/PandaPhoto-Updates/releases/download/v4.63.0/PandaPhoto-4.63.0-Mac.command",
+      "sha256": "620189d62d178cc0fa8c40097e79775afbdd06427ed0900c70e3b89f219ae985"
     }
   }
 }
