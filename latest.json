@@ -1,17 +1,17 @@
 {
-  "version": "4.63.0",
+  "version": "4.64.0",
   "released_at": "2026-12-28",
-  "notes": "MOTOR DE EXPORTAÇÃO MAIS ESPERTO\n\n• Concorrência adaptativa: a exportação mede a RAM livre na hora e ajusta\n  quantas fotos processa ao mesmo tempo, evitando travar em lotes grandes\n  (rumo à meta de 5.000 fotos). Divide a capacidade de forma justa quando há\n  várias exportações ao mesmo tempo.\n• Cada processo de trabalho limita as threads internas do OpenCV: acaba a\n  sobrecarga de \"paralelismo dentro de paralelismo\" em computadores com\n  muitos núcleos (exportação mais estável e, em geral, mais rápida).\n• Contagem de núcleos respeita a afinidade/limites do sistema.\n• Não muda resolução, qualidade JPEG nem amostragem de cor.",
+  "notes": "EXPORTAÇÃO RÁPIDA MESMO COM APPS ABERTOS\n\n• Corrigido: a exportação ficava lenta quando havia muitos programas abertos\n  (a conta usava a RAM LIVRE, que despenca com apps, e reduzia demais quantas\n  fotos processava por vez). Agora a conta usa os NÚCLEOS e a RAM TOTAL\n  (valores estáveis), com um piso mínimo — não precisa mais fechar programas.\n• Todos os núcleos trabalhando: quando a memória limita o número de fotos em\n  paralelo, cada processo passa a usar mais threads do OpenCV, então nenhum\n  núcleo fica ocioso.\n• Não muda resolução, qualidade JPEG nem amostragem de cor (mesma imagem).",
   "assets": {
     "windows": {
-      "filename": "PandaPhoto-4.63.0-Windows.bat",
-      "url": "https://github.com/Adalbertoajr/PandaPhoto-Updates/releases/download/v4.63.0/PandaPhoto-4.63.0-Windows.bat",
-      "sha256": "e43822648bee4d00546bfaec1aca3e44421d4dfa061396d5e018ffa61e9ce1f9"
+      "filename": "PandaPhoto-4.64.0-Windows.bat",
+      "url": "https://github.com/Adalbertoajr/PandaPhoto-Updates/releases/download/v4.64.0/PandaPhoto-4.64.0-Windows.bat",
+      "sha256": "f5da9c53fe47bf0510d7a9bb4d8ccc02bb52dabe3d30939767ebecaeeb1b2ea3"
     },
     "mac": {
-      "filename": "PandaPhoto-4.63.0-Mac.command",
-      "url": "https://github.com/Adalbertoajr/PandaPhoto-Updates/releases/download/v4.63.0/PandaPhoto-4.63.0-Mac.command",
-      "sha256": "620189d62d178cc0fa8c40097e79775afbdd06427ed0900c70e3b89f219ae985"
+      "filename": "PandaPhoto-4.64.0-Mac.command",
+      "url": "https://github.com/Adalbertoajr/PandaPhoto-Updates/releases/download/v4.64.0/PandaPhoto-4.64.0-Mac.command",
+      "sha256": "913a375b24d1cad6627ee0b8c48b6c2a545dcfdbfc9762049110393bd9d40608"
     }
   }
 }
