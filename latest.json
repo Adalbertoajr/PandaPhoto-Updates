@@ -1,17 +1,17 @@
 {
-  "version": "4.61.0",
+  "version": "4.62.0",
   "released_at": "2026-12-28",
-  "notes": "VERSÕES NO PAINEL DA ESQUERDA\n\n• A escolha de versão saiu da faixa de baixo (que ficava apertada) e virou\n  uma seção \"Versões\" no painel da esquerda, com um cartão por versão.\n• A versão ABERTA fica destacada em verde (borda, nome e bolinha).\n• Botões Nova / Renomear / Excluir logo abaixo. Os atalhos foram para o fim.",
+  "notes": "PRESETS \"LUAN\" (ESTILO SHOW/DVD)\n\n• Novo grupo \"Luan Presets\" com 4 estilos inspirados na coloração de fotos\n  de turnê/DVD (pele quente e natural, fundo azul-petróleo, pretos\n  profundos): Cinematic (Teal & Orange), Palco Quente, Palco Frio e Arena.\n• Observação: são presets que RECRIAM o visual; não são os arquivos\n  originais de ninguém (não dá para extrair presets de fotos publicadas).",
   "assets": {
     "windows": {
-      "filename": "PandaPhoto-4.61.0-Windows.bat",
-      "url": "https://github.com/Adalbertoajr/PandaPhoto-Updates/releases/download/v4.61.0/PandaPhoto-4.61.0-Windows.bat",
-      "sha256": "15e912583dbf640678fdff6c5cbc4c9b9bdd245f3484604346cd35a4c1a5f857"
+      "filename": "PandaPhoto-4.62.0-Windows.bat",
+      "url": "https://github.com/Adalbertoajr/PandaPhoto-Updates/releases/download/v4.62.0/PandaPhoto-4.62.0-Windows.bat",
+      "sha256": "afc2cfbec830f972df0cb6babfcdc125095ada11bc641f13a36044a47760e262"
     },
     "mac": {
-      "filename": "PandaPhoto-4.61.0-Mac.command",
-      "url": "https://github.com/Adalbertoajr/PandaPhoto-Updates/releases/download/v4.61.0/PandaPhoto-4.61.0-Mac.command",
-      "sha256": "4ba4615629367cbce2d6df6c45d82c2440dc9201a5f8c1518a452de19540a80b"
+      "filename": "PandaPhoto-4.62.0-Mac.command",
+      "url": "https://github.com/Adalbertoajr/PandaPhoto-Updates/releases/download/v4.62.0/PandaPhoto-4.62.0-Mac.command",
+      "sha256": "b29da848f9543313b6c5d8a87ab56daaddd32fe1becd23ce760fd218bc5520a5"
     }
   }
 }
