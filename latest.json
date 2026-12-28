@@ -1,17 +1,17 @@
 {
-  "version": "4.60.0",
+  "version": "4.61.0",
   "released_at": "2026-12-28",
-  "notes": "RODAS DE COR (COLOR WHEELS, ESTILO DAVINCI)\n\n• Em \"Color grading\" agora há 3 rodas de cor (Sombras, Médios, Realces):\n  arraste para dar cor a cada faixa de brilho, como num programa de cinema.\n  Duplo clique na roda zera. Os controles de Matiz/Intensidade continuam\n  embaixo, sincronizados com as rodas.\n• Já fazia parte do motor (entra na mesma LUT da exportação): NÃO deixa a\n  exportação mais lenta.",
+  "notes": "VERSÕES NO PAINEL DA ESQUERDA\n\n• A escolha de versão saiu da faixa de baixo (que ficava apertada) e virou\n  uma seção \"Versões\" no painel da esquerda, com um cartão por versão.\n• A versão ABERTA fica destacada em verde (borda, nome e bolinha).\n• Botões Nova / Renomear / Excluir logo abaixo. Os atalhos foram para o fim.",
   "assets": {
     "windows": {
-      "filename": "PandaPhoto-4.60.0-Windows.bat",
-      "url": "https://github.com/Adalbertoajr/PandaPhoto-Updates/releases/download/v4.60.0/PandaPhoto-4.60.0-Windows.bat",
-      "sha256": "a38a6c857f24a15278f004b3ac43d042fc4b7ac2625d4bdfc725c1d3ee976555"
+      "filename": "PandaPhoto-4.61.0-Windows.bat",
+      "url": "https://github.com/Adalbertoajr/PandaPhoto-Updates/releases/download/v4.61.0/PandaPhoto-4.61.0-Windows.bat",
+      "sha256": "15e912583dbf640678fdff6c5cbc4c9b9bdd245f3484604346cd35a4c1a5f857"
     },
     "mac": {
-      "filename": "PandaPhoto-4.60.0-Mac.command",
-      "url": "https://github.com/Adalbertoajr/PandaPhoto-Updates/releases/download/v4.60.0/PandaPhoto-4.60.0-Mac.command",
-      "sha256": "afeaf49f879d15fb690f7273531c9dc5707a683cf5e798cbee236c239cf86208"
+      "filename": "PandaPhoto-4.61.0-Mac.command",
+      "url": "https://github.com/Adalbertoajr/PandaPhoto-Updates/releases/download/v4.61.0/PandaPhoto-4.61.0-Mac.command",
+      "sha256": "4ba4615629367cbce2d6df6c45d82c2440dc9201a5f8c1518a452de19540a80b"
     }
   }
 }
